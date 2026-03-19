@@ -1,0 +1,28 @@
+spring:
+  application:
+    name: turbo-pos-rewards-engine
+  threads:
+    virtual:
+      enabled: true
+  data:
+    redis:
+      host: ${REDIS_HOST:localhost}
+      port: ${REDIS_PORT:6379}
+      password: ${REDIS_PASSWORD:}
+      timeout: 2s
+
+grpc:
+  server:
+    port: ${GRPC_PORT:9090}
+    reflection-service-enabled: true
+
+app:
+  redis:
+    host: ${REDIS_HOST:localhost}
+    port: ${REDIS_PORT:6379}
+    password: ${REDIS_PASSWORD:}
+
+logging:
+  level:
+    root: INFO
+    com.turbopos.rewards: INFO

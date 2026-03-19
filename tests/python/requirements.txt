@@ -1,0 +1,4 @@
+grpcio==1.62.2
+grpcio-tools==1.62.2
+pytest==8.3.5
+redis==5.2.1
